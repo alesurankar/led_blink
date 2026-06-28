@@ -3,6 +3,7 @@ idf_component_register(
   "main.cpp"
   "led_controller.cpp"
   "pwm_led.cpp"
+  "button.cpp"
   INCLUDE_DIRS 
   "."
 )
